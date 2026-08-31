@@ -111,6 +111,7 @@ const LandingPage = () => {
                 </div>
             </header>
 
+            <main>
             <section id="top" className="relative min-h-screen bg-black overflow-hidden hero-section">
                 <div
                     className="absolute inset-0 grid-bg"
@@ -263,6 +264,8 @@ const LandingPage = () => {
                 <HumanTeam />
                 <MarketOpportunity />
             </div>
+
+            </main>
 
             <footer className="relative bg-black py-20">
                 <div className="container-responsive">

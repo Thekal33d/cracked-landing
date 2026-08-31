@@ -1,0 +1,58 @@
+# Cracked Studios
+
+> A web3 game studio in Kaduna, Nigeria, shipping games that live inside wallets. Games are distributed as mini apps inside wallets people already use and have already funded — MiniPay on Celo, Nimiq Pay on Base — so the distance between seeing a game and playing it is one tap. Two founders and eleven AI agents.
+
+Site: https://crackedstudios.xyz
+Contact: support@crackedstudios.xyz
+
+## Key figures
+
+All figures are public on Dune. Player counts are per-title unique wallets and are not de-duplicated across games.
+
+- 24,415 players onboarded across Blokaz and Nukko
+- 101,112 on-chain transactions generated
+- 3 chains with live mainnet deployments (Celo, Base, Starknet)
+- 11 AI agents ("Signals") running the studio's internal operating system, The Rig
+- 100+ developers mentored across Africa
+- ~$200 monthly operating cost
+
+## Live games
+
+- [Terreno](https://terreno.world): Competitive land grab on a map of the real world. 5,622 plots on one shared world map; every plot is owned, priced by the market and always for sale. Prices double on every sale and idle land decays. Base Mainnet, USDC, Nimiq Pay mini app. Live since August 2026.
+- [Blokaz](https://blokaz.xyz): Provably fair on-chain block puzzle with USDC prize pools. Every session is committed on-chain before play begins. Celo Mainnet, distributed through MiniPay. 17,002 players, 70,864 transactions.
+- [Nukko](https://nukko.xyz): Planet drop merge game with on-chain leaderboards. Celo Mainnet, built for MiniPay. 7,413 players, 30,248 transactions, 13,960 games played.
+
+## In production
+
+- LootGrid: A 3D search-and-deduce game played in the browser. Search a location, collect clues, work out where the day's hidden item is. Prototype in progress.
+- Neon Sentinel: Second 3D title. Designed and scoped, currently paused.
+- Terreno maps 2–8: Seven continent maps already built, gated behind a runtime switch. Each opens as its own land rush.
+
+## Shipped, now shelved
+
+Finished builds no longer being developed.
+
+- Tweetle: On-chain prediction mini-game. 16,595 contract interactions, 2,811 games created, roughly 98 transactions per player. Exceptional engagement, no distribution.
+- [Uzoza](https://uzoza.xyz): AI facial analysis with on-chain score minting, Base Mainnet.
+- [Otterpay](https://otterpay.xyz): Yield-bearing payments app on Starknet Mainnet. Idle balances auto-earn through Vesu, fully gasless, social login.
+- [BitDrum](https://bitdrum.xyz): Vault-backed BTC prediction markets with one-minute resolution, Somnia testnet.
+- [Noah Protocol](https://noahprotocol.xyz): ZK identity — verify once, use everywhere, no PII stored. Starknet and Avalanche testnet. 7th place, Starknet Re{define} Privacy Track 2025.
+
+## The Rig
+
+Eleven AI agents, called Signals, run continuously alongside the two founders: Vanta (revenue intelligence), Flare (marketing and content), Echo (community), Prism (analytics), Forge (engineering support), Thread (sales and partnerships), Vault (business operations), Static (ideation), Circuit (product recommendations), Ink (editorial), Spark (marketing strategy). Every Signal reads from a shared knowledge base, The Stack, and writes outputs that other Signals consume.
+
+## Team
+
+- Abdulsamad Sadiq — Founder, Product, Engineering & Strategy. Shipped Blokaz, Nukko, Tweetle and Terreno. Top 0.1% globally on OnlyDust. Grand Prize at the ConsenSys NAVH hackathon, runner-up at the JP Morgan × Onyx Digital Identity hackathon, two prize tracks at ETHGlobal 2025. https://otaiki.xyz
+- Onanike Samuel Chisom — Co-Founder, Smart Contracts & Security. Live mainnet deployments on Starknet (Otterpay), Celo (Blokaz) and Avalanche (Noah). Led Noah to 7th place at Starknet Re{define} 2025 and Top 100 on Avalanche Build Game for Founders.
+
+## Recognition
+
+Grant funding from Celo Prezenti. Hackathon wins and placements with Starknet, Avalanche, Chainlink, Masa, Filecoin via BlockHeaderWeb3, ConsenSys, JP Morgan Onyx, and CoLab × DFS Kaduna (Gates Foundation-sponsored). Ranked top 0.1% globally on OnlyDust.
+
+## Links
+
+- [X / Twitter](https://x.com/TweetleHQ)
+- [GitHub](https://github.com/Crackedstudio/)
+- [Telegram](https://t.me/+sRQ1KKINUzlhZjc8)

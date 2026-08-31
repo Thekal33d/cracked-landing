@@ -43,12 +43,12 @@ const ProductCard = ({ product, index }: { product: Product; index: number }) =>
                     {product.category}
                 </p>
             ) : null}
-            <h3
+            <h4
                 className="text-3xl font-black mb-3 uppercase relative z-10"
                 style={{ color: isShelved ? "#B8B8B8" : accent }}
             >
                 {product.name}
-            </h3>
+            </h4>
             <p className="text-[#F2F2F2] text-base font-medium italic mb-3 relative z-10">
                 {product.tagline}
             </p>

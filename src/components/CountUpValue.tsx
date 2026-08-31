@@ -8,6 +8,11 @@ interface CountUpValueProps {
     decimals?: number;
 }
 
+// Build-time prerendering loads every route with ?prerender=1 so that crawlers
+// (and the static HTML in dist/) see the final figures instead of a page of zeroes.
+const isPrerender =
+    typeof window !== "undefined" && window.location.search.includes("prerender");
+
 const CountUpValue = ({
     end,
     duration = 1400,
@@ -16,13 +21,13 @@ const CountUpValue = ({
     decimals = 0,
 }: CountUpValueProps) => {
     const ref = useRef<HTMLSpanElement | null>(null);
-    const [value, setValue] = useState(0);
+    const [value, setValue] = useState(isPrerender ? end : 0);
     const [hasStarted, setHasStarted] = useState(false);
 
     useEffect(() => {
         const node = ref.current;
 
-        if (!node || hasStarted) {
+        if (!node || hasStarted || isPrerender) {
             return;
         }
 
@@ -44,7 +49,7 @@ const CountUpValue = ({
     }, [hasStarted]);
 
     useEffect(() => {
-        if (!hasStarted) {
+        if (!hasStarted || isPrerender) {
             return;
         }
 
@@ -66,10 +71,15 @@ const CountUpValue = ({
         return () => window.cancelAnimationFrame(frame);
     }, [duration, end, hasStarted]);
 
+    const formatted = new Intl.NumberFormat("en-US", {
+        minimumFractionDigits: decimals,
+        maximumFractionDigits: decimals,
+    }).format(value);
+
     return (
         <span ref={ref}>
             {prefix}
-            {value.toFixed(decimals)}
+            {formatted}
             {suffix}
         </span>
     );
