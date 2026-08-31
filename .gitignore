@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Puppeteer browser download (see .puppeteerrc.cjs)
+.cache

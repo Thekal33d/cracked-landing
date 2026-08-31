@@ -105,10 +105,38 @@ const setHead = (html, { title, description, canonical }) => {
 const { server, port } = await serveDist();
 // "shell" uses chrome-headless-shell, which is what `puppeteer browsers install`
 // leaves behind; set PUPPETEER_EXECUTABLE_PATH to point at any other Chrome.
-const browser = await puppeteer.launch({
-    headless: "shell",
-    executablePath: process.env.PUPPETEER_EXECUTABLE_PATH || undefined,
-});
+let browser;
+
+try {
+    browser = await puppeteer.launch({
+        headless: "shell",
+        executablePath: process.env.PUPPETEER_EXECUTABLE_PATH || undefined,
+    });
+} catch (error) {
+    server.close();
+
+    // A deploy that ships un-prerendered HTML is worse for SEO but still works;
+    // a deploy that fails outright does not. Set PRERENDER_REQUIRED=1 to make
+    // a missing browser a hard error instead.
+    if (process.env.PRERENDER_REQUIRED === "1") {
+        throw error;
+    }
+
+    console.warn(
+        [
+            "",
+            "  !! PRERENDER SKIPPED — could not launch a browser.",
+            `     ${error.message.split("\n")[0]}`,
+            "     dist/ ships as a client-rendered SPA, so crawlers that do not run",
+            "     JavaScript will see an empty page. Fix with:",
+            "       npx puppeteer browsers install chrome",
+            "     or set PUPPETEER_EXECUTABLE_PATH to an existing Chrome binary.",
+            "",
+        ].join("\n"),
+    );
+
+    process.exit(0);
+}
 
 try {
     for (const route of routes) {
