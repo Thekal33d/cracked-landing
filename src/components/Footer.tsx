@@ -23,7 +23,7 @@ const Footer = ({ onOpenWhitepaper }: FooterProps) => {
                 <div className="footer-column">
                     <p className="footer-brand">CRACKED STUDIOS</p>
                     <p className="footer-tagline">Play. Build. Belong.</p>
-                    <p className="footer-copy">Lagos, Nigeria · Global Products</p>
+                    <p className="footer-copy">Kaduna, Nigeria · Building for global players</p>
                     <button type="button" className="footer-link" onClick={onOpenWhitepaper}>
                         View Whitepaper
                     </button>

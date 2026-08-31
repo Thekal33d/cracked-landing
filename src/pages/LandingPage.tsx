@@ -8,11 +8,13 @@ import MarketOpportunity from "../components/landingpage/MarketOpportunity";
 import { TwitterIcon } from "../components/BrutalistIcons";
 
 const heroStats = [
-    { value: 6, label: "Live Products", prefix: "", suffix: "" },
-    { value: 5, label: "Chains Deployed", prefix: "", suffix: "" },
-    { value: 11, label: "AI Signals (The Rig)", prefix: "", suffix: "" },
-    { value: 100, label: "Developers Mentored", prefix: "", suffix: "+" },
+    { value: 24415, label: "Players onboarded across Blokaz and Nukko", prefix: "", suffix: "" },
+    { value: 101112, label: "On-chain transactions generated", prefix: "", suffix: "" },
+    { value: 3, label: "Chains with live mainnet deployments", prefix: "", suffix: "" },
+    { value: 11, label: "AI Signals running The Rig", prefix: "", suffix: "" },
 ];
+
+const TERRENO_URL = "https://terreno.world";
 
 const heroSignals = ["Vanta", "Flare", "Prism", "Forge", "Echo", "Spark"];
 
@@ -60,12 +62,14 @@ const LandingPage = () => {
                                         {link.label}
                                     </a>
                                 ))}
-                            </div>
-
-                            <div className="hidden lg:flex items-center gap-4">
-                                <span className={`text-[#F2F2F2] text-xs uppercase tracking-[0.25em] font-mono transition-opacity duration-300 ${isScrolled ? "opacity-100" : "opacity-70"}`}>
-                                    Play. Build. Belong.
-                                </span>
+                                <a
+                                    href={TERRENO_URL}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="border-2 border-[#16A349] px-4 py-3 bg-[#16A349] text-black font-black text-sm uppercase tracking-wider glitch-button"
+                                >
+                                    Play Terreno
+                                </a>
                             </div>
 
                             <button
@@ -92,6 +96,15 @@ const LandingPage = () => {
                                         {link.label}
                                     </a>
                                 ))}
+                                <a
+                                    href={TERRENO_URL}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    onClick={() => setIsMobileOpen(false)}
+                                    className="border-2 border-[#16A349] px-4 py-3 bg-[#16A349] text-black font-black text-sm uppercase tracking-wider"
+                                >
+                                    Play Terreno
+                                </a>
                             </div>
                         ) : null}
                     </nav>
@@ -147,7 +160,7 @@ const LandingPage = () => {
                             <div className="border-2 border-[#16A349] p-6 bg-black glitch-box relative overflow-hidden">
                                 <div className="absolute inset-0 glitch-scan"></div>
                                 <p className="text-[#16A349] text-sm font-black uppercase tracking-[0.2em] mb-3 relative z-10">
-                                    Lagos, Nigeria · Global Products
+                                    The Rig · Eleven Signals running
                                 </p>
                                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 relative z-10">
                                     {heroSignals.map((signal, index) => (
@@ -171,14 +184,14 @@ const LandingPage = () => {
                                     />
                                 </div>
                                 <p className="text-[#16A349] text-sm md:text-base font-black uppercase tracking-[0.24em] mb-4 relative z-10">
-                                    Play. Build. Belong.
+                                    Kaduna, Nigeria · Live on Celo, Base and Starknet
                                 </p>
-                                <h1 className="text-6xl md:text-8xl lg:text-9xl font-black leading-none relative z-10 glitch-text">
-                                    <span className="block text-[#00FF66] mb-2 glitch-word" data-text="THE STUDIO THAT">
-                                        THE STUDIO THAT
+                                <h1 className="text-5xl md:text-7xl lg:text-8xl font-black leading-none relative z-10 glitch-text">
+                                    <span className="block text-[#00FF66] mb-2 glitch-word" data-text="GAMES THAT LIVE">
+                                        GAMES THAT LIVE
                                     </span>
-                                    <span className="block text-[#16A349] glitch-word" data-text="DOESN'T SLEEP.">
-                                        DOESN&apos;T SLEEP.
+                                    <span className="block text-[#16A349] glitch-word" data-text="INSIDE WALLETS.">
+                                        INSIDE WALLETS.
                                     </span>
                                 </h1>
                             </div>
@@ -186,19 +199,27 @@ const LandingPage = () => {
                             <div className="border-2 border-[#16A349] p-6 bg-black glitch-box description-box relative overflow-hidden">
                                 <div className="absolute inset-0 glitch-scan"></div>
                                 <p className="text-lg md:text-xl text-[#F2F2F2] leading-relaxed font-medium relative z-10">
-                                    Cracked Studios is a human-AI hybrid web3 studio building games, consumer apps, DeFi products, and developer infrastructure.
+                                    Most web3 games ask you to install a wallet, fund it, then play. Every step drops most of the market. We ship games as mini apps inside wallets people already use and have already funded — so the distance between seeing a game and playing it is one tap.
                                 </p>
-                                <p className="text-lg md:text-xl text-[#F2F2F2] leading-relaxed font-medium mt-4 relative z-10">
-                                    Six live products. Eleven AI agents. One team that ships.
+                                <p className="text-lg md:text-xl text-[#00FF66] leading-relaxed font-black mt-4 relative z-10">
+                                    Three live titles. 24,415 players onboarded. Two founders and eleven AI agents.
                                 </p>
                             </div>
 
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                 <a
-                                    href="#products"
+                                    href={TERRENO_URL}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
                                     className="border-2 border-[#16A349] px-8 py-4 bg-[#16A349] text-black font-black text-lg uppercase tracking-wider glitch-button relative group overflow-hidden text-center"
                                 >
                                     <div className="absolute inset-0 glitch-scan"></div>
+                                    <span className="relative z-10">PLAY TERRENO</span>
+                                </a>
+                                <a
+                                    href="#products"
+                                    className="border-2 border-[#16A349] px-8 py-4 bg-black text-[#00FF66] font-black text-lg uppercase tracking-wider glitch-button-outline relative group overflow-hidden text-center"
+                                >
                                     <span className="relative z-10">EXPLORE PRODUCTS</span>
                                 </a>
                             </div>
@@ -219,6 +240,10 @@ const LandingPage = () => {
                                     </div>
                                 ))}
                             </div>
+
+                            <p className="text-[#B8B8B8] text-xs font-medium leading-relaxed">
+                                Player counts are per-title unique wallets, not de-duplicated across games. All figures are public on Dune.
+                            </p>
                         </div>
                     </div>
 
@@ -256,27 +281,30 @@ const LandingPage = () => {
                                     CRACKED STUDIOS
                                 </h2>
                                 <p className="text-[#00FF66] text-lg font-black uppercase mb-2">
-                                    Play. Build. Belong.
+                                    Games that live inside wallets.
                                 </p>
                                 <p className="text-[#F2F2F2] text-base font-medium">
-                                    Lagos, Nigeria · Global Products
+                                    Kaduna, Nigeria · Building for global players
                                 </p>
                             </div>
 
                             <div>
                                 <p className="text-[#16A349] text-lg font-black uppercase mb-4">PRODUCTS</p>
                                 <div className="grid gap-3">
+                                    <a href={TERRENO_URL} target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
+                                        Terreno
+                                    </a>
                                     <a href="https://blokaz.xyz" target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
                                         Blokaz
                                     </a>
-                                    <a href="https://uzoza.xyz" target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        Uzoza
+                                    <a href="https://nukko.xyz" target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
+                                        Nukko
                                     </a>
+                                    <span className="text-[#B8B8B8] font-medium">
+                                        LootGrid <span className="text-xs font-mono uppercase">· in production</span>
+                                    </span>
                                     <a href="https://otterpay.xyz" target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
                                         Otterpay
-                                    </a>
-                                    <a href="https://bitdrum.xyz" target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        BitDrum
                                     </a>
                                     <a href="https://noahprotocol.xyz" target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
                                         Noah Protocol
@@ -316,7 +344,7 @@ const LandingPage = () => {
                             © 2026 CRACKED STUDIOS · BUILT WITH THE RIG
                         </p>
                         <p className="text-[#F2F2F2] font-medium">
-                            All products are live or in active development.
+                            Three live titles. Everything we have built is listed above, including the things we stopped.
                         </p>
                     </div>
                 </div>

@@ -48,7 +48,7 @@ Our raise: **$50,000 pre-seed** to secure operational runway, accelerate shippin
 
 ### 2.1 Who We Are
 
-Cracked Studios is a **Lagos, Nigeria-based web3 multi-product studio** with a global audience mandate. We build games, consumer apps, and developer tooling that are:
+Cracked Studios is a **Kaduna, Nigeria-based web3 multi-product studio** with a global audience mandate. We build games, consumer apps, and developer tooling that are:
 
 - **Easy to enter** — frictionless onboarding, hybrid wallet options, Web2-grade UX
 - **Fun to play** — social loops, addictive mechanics, competitive stakes

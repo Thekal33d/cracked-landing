@@ -1,18 +1,18 @@
 const marketStats = [
     {
         value: "$187B",
-        label: "Global gaming market (2024)",
+        label: "Global gaming market, 2024",
         note: "3.3B players",
     },
     {
         value: "$120B+",
-        label: "Web3 gaming projected by 2032",
+        label: "Projected web3 gaming by 2032",
         note: "From $25B today",
     },
     {
         value: "700M+",
         label: "Africans under 35",
-        note: "The primary audience",
+        note: "Our primary audience",
     },
 ];
 
@@ -36,14 +36,11 @@ const MarketOpportunity = () => {
                 <div className="border-2 border-[#16A349] p-8 mb-12 bg-black text-center relative glitch-box overflow-hidden">
                     <div className="absolute inset-0 glitch-scan"></div>
                     <p className="text-[#16A349] text-sm md:text-base font-black uppercase tracking-[0.2em] mb-4 relative z-10">
-                        THE OPPORTUNITY
+                        WHY THIS MARKET
                     </p>
-                    <h2 className="text-5xl md:text-6xl font-black mb-4 text-[#F2F2F2] relative z-10 glitch-text">
-                        CULTURE-NATIVE PRODUCTS.
+                    <h2 className="text-4xl md:text-5xl font-black mb-4 text-[#F2F2F2] relative z-10 glitch-text">
+                        THE AUDIENCE IS ALREADY HOLDING A <span className="text-[#16A349] glitch-word" data-text="FUNDED WALLET">FUNDED WALLET</span>.
                     </h2>
-                    <p className="text-[#F2F2F2] text-lg font-medium max-w-3xl mx-auto relative z-10">
-                        Massive addressable market, low-friction wedge, and distribution rooted in youth culture.
-                    </p>
                 </div>
 
                 <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 mb-8">
@@ -67,8 +64,8 @@ const MarketOpportunity = () => {
                 </div>
 
                 <div className="border-l-4 border-[#00FF66] pl-6 py-2">
-                    <p className="text-xl md:text-2xl font-black text-[#F2F2F2] uppercase">
-                        &gt;30% of mainstream gamers avoid web3 because of onboarding friction. We fix that.
+                    <p className="text-lg md:text-xl font-black text-[#F2F2F2]">
+                        Onboarding friction is the reason most mainstream players never try a web3 game. In the markets we build for, wallets like MiniPay have already removed it. We build where that is already true.
                     </p>
                 </div>
             </div>

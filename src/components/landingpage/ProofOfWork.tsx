@@ -1,24 +1,29 @@
 import CountUpValue from "../CountUpValue";
 
+// TODO: swap for the public Blokaz dashboard URL once it is published.
+const DUNE_URL = "https://dune.com/samueltheanalysts";
+
 const stats = [
-    { end: 23453, label: "Unique on-chain users (Blokaz + Nukko)", prefix: "", suffix: "" },
-    { end: 96781, label: "Total contract interactions", prefix: "", suffix: "" },
-    { end: 16557, label: "Blokaz players onboarded", prefix: "", suffix: "" },
-    { end: 6896, label: "Nukko players onboarded", prefix: "", suffix: "" },
-    { end: 12859, label: "Nukko games played", prefix: "", suffix: "" },
-    { end: 9288, label: "Nukko scores submitted on-chain", prefix: "", suffix: "" },
-    { end: 238, label: "Blokaz active players (last 7 days)", prefix: "", suffix: "" },
-    { end: 5, label: "Chains with live deployments", prefix: "", suffix: "" },
+    { end: 24415, label: "Players across Blokaz and Nukko", prefix: "", suffix: "" },
+    { end: 101112, label: "Total contract interactions", prefix: "", suffix: "" },
+    { end: 16595, label: "Tweetle contract interactions, ~98 per player", prefix: "", suffix: "" },
+    { end: 3, label: "Live mainnet chains", prefix: "", suffix: "" },
+    { end: 8, label: "Terreno maps built", prefix: "", suffix: "" },
     { end: 100, label: "Developers mentored across Africa", prefix: "", suffix: "+" },
 ];
 
-const validators = [
+const recognition = [
+    "Celo Prezenti",
     "Starknet",
-    "CoreDAO",
     "Avalanche",
-    "Gates Foundation",
-    "BlockheaderWeb3",
-    "BlockFuseLabs",
+    "Chainlink",
+    "Masa",
+    "Filecoin",
+    "BlockHeaderWeb3",
+    "ConsenSys",
+    "JP Morgan Onyx",
+    "CoLab × DFS Kaduna",
+    "OnlyDust",
 ];
 
 const ProofOfWork = () => {
@@ -46,8 +51,8 @@ const ProofOfWork = () => {
                     <p className="text-[#16A349] text-sm md:text-base font-black uppercase tracking-[0.2em] mb-4 relative z-10">
                         PROOF OF WORK
                     </p>
-                    <h2 className="text-5xl md:text-6xl font-black mb-4 text-[#F2F2F2] relative z-10 glitch-text">
-                        THE NUMBERS ARE <span className="text-[#16A349] glitch-word" data-text="ON-CHAIN">ON-CHAIN</span>
+                    <h2 className="text-4xl md:text-6xl font-black mb-4 text-[#F2F2F2] relative z-10 glitch-text">
+                        THE NUMBERS ARE <span className="text-[#16A349] glitch-word" data-text="ON-CHAIN">ON-CHAIN</span>. SO ARE THE DASHBOARDS.
                     </h2>
                 </div>
 
@@ -68,13 +73,37 @@ const ProofOfWork = () => {
                     ))}
                 </div>
 
+                <div className="text-center mb-16">
+                    <a
+                        href={DUNE_URL}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-block border-2 border-[#16A349] px-8 py-4 bg-[#16A349] text-black font-black text-base uppercase tracking-wider glitch-button relative overflow-hidden"
+                    >
+                        <div className="absolute inset-0 glitch-scan"></div>
+                        <span className="relative z-10">VIEW THE BLOKAZ DASHBOARD ON DUNE →</span>
+                    </a>
+                </div>
+
+                <div className="border-2 border-[#16A349] p-8 bg-black glitch-box relative overflow-hidden mb-6">
+                    <div className="absolute inset-0 glitch-scan"></div>
+                    <p className="text-[#16A349] text-sm md:text-base font-black uppercase tracking-[0.2em] mb-4 relative z-10">
+                        RECOGNITION
+                    </p>
+                    <h3 className="text-2xl md:text-3xl font-black mb-4 text-[#F2F2F2] uppercase relative z-10">
+                        Where our work has been recognised
+                    </h3>
+                    <p className="text-[#F2F2F2] text-base md:text-lg font-medium max-w-4xl relative z-10">
+                        Grant funding from Celo Prezenti. Hackathon wins and placements with Starknet, Avalanche, Chainlink, Masa, Filecoin via BlockHeaderWeb3, ConsenSys, JP Morgan Onyx, and CoLab × DFS Kaduna (Gates Foundation-sponsored). Ranked top 0.1% globally on OnlyDust.
+                    </p>
+                </div>
+
                 <div className="border-2 border-[#16A349] p-4 bg-black glitch-box relative overflow-hidden">
                     <div className="absolute inset-0 glitch-scan"></div>
                     <div className="marquee-track whitespace-nowrap relative z-10 text-[#F2F2F2] font-black uppercase tracking-[0.2em]">
-                        {validators.concat(validators).map((item, index) => (
+                        {recognition.concat(recognition).map((item, index) => (
                             <span key={`${item}-${index}`} className="inline-block mr-10">
-                                {index === 0 ? "Backed and validated by:" : item}
-                                {index === 0 ? "" : ""}
+                                {item}
                             </span>
                         ))}
                     </div>

@@ -23,7 +23,7 @@ const HumanTeam = () => {
                         THE HUMANS
                     </p>
                     <h2 className="text-5xl md:text-6xl font-black mb-4 text-[#F2F2F2] relative z-10 glitch-text">
-                        SMALL TEAM. <span className="text-[#16A349] glitch-word" data-text="MASSIVE OUTPUT">MASSIVE OUTPUT</span>
+                        TWO FOUNDERS. <span className="text-[#16A349] glitch-word" data-text="BOTH SHIP.">BOTH SHIP.</span>
                     </h2>
                 </div>
 
@@ -53,7 +53,7 @@ const HumanTeam = () => {
                             </p>
 
                             {member.chains.length > 0 ? (
-                                <div className="relative z-10 flex flex-wrap gap-3">
+                                <div className="relative z-10 flex flex-wrap items-center gap-3">
                                     {member.chains.map((chain) => (
                                         <span
                                             key={chain}
@@ -62,6 +62,16 @@ const HumanTeam = () => {
                                             {chain}
                                         </span>
                                     ))}
+                                    {member.link ? (
+                                        <a
+                                            href={member.link.href}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="border border-[#00FF66] px-3 py-2 text-[#00FF66] text-xs font-mono uppercase tracking-wider hover:bg-[#00FF66] hover:text-black"
+                                        >
+                                            {member.link.label}
+                                        </a>
+                                    ) : null}
                                 </div>
                             ) : null}
                         </div>

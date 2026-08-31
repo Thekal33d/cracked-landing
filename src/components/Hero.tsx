@@ -33,7 +33,7 @@ const Hero = ({ onOpenWhitepaper }: HeroProps) => {
                     </div>
 
                     <div className="hero-stack">
-                        <p className="hero-kicker">Lagos, Nigeria · Global Products</p>
+                        <p className="hero-kicker">Kaduna, Nigeria · Building for global players</p>
                         <h1 className="hero-title">
                             The Studio That
                             <br />
