@@ -1,22 +1,29 @@
 import { useEffect, useState } from "react";
 import CountUpValue from "../components/CountUpValue";
+import WhatWeBuild from "../components/landingpage/WhatWeBuild";
 import ProductsShowcase from "../components/landingpage/ProductsShowcase";
-import RigShowcase from "../components/landingpage/RigShowcase";
+import WhatWeDo from "../components/landingpage/WhatWeDo";
+import HowWeWork from "../components/landingpage/HowWeWork";
+import ValueModel from "../components/landingpage/ValueModel";
 import ProofOfWork from "../components/landingpage/ProofOfWork";
-import HumanTeam from "../components/landingpage/HumanTeam";
-import MarketOpportunity from "../components/landingpage/MarketOpportunity";
+import About from "../components/landingpage/About";
+import Contact from "../components/landingpage/Contact";
+import { buildCategories } from "../data/capabilities";
 import { TwitterIcon } from "../components/BrutalistIcons";
 
 const heroStats = [
-    { value: 24415, label: "Players onboarded across Blokaz and Nukko", prefix: "", suffix: "" },
+    { value: 8, label: "Products shipped into the market", prefix: "", suffix: "" },
+    { value: 24415, label: "Accounts onboarded across live products", prefix: "", suffix: "" },
     { value: 101112, label: "On-chain transactions generated", prefix: "", suffix: "" },
     { value: 3, label: "Chains with live mainnet deployments", prefix: "", suffix: "" },
-    { value: 11, label: "AI Signals running The Rig", prefix: "", suffix: "" },
 ];
 
-const TERRENO_URL = "https://terreno.world";
-
-const heroSignals = ["Vanta", "Flare", "Prism", "Forge", "Echo", "Spark"];
+const capabilityLine = [
+    "Product development",
+    "Commercial software",
+    "Integrations",
+    "Products we own",
+];
 
 const LandingPage = () => {
     const [isScrolled, setIsScrolled] = useState(false);
@@ -33,8 +40,10 @@ const LandingPage = () => {
 
     const navLinks = [
         { label: "Products", href: "#products" },
-        { label: "The Rig", href: "#rig" },
-        { label: "Team", href: "#team" },
+        { label: "What We Do", href: "#what-we-do" },
+        { label: "How We Work", href: "#how-we-work" },
+        { label: "About", href: "#about" },
+        { label: "Contact", href: "#contact" },
     ];
 
     return (
@@ -45,14 +54,14 @@ const LandingPage = () => {
 
             <header className={`sticky-nav ${isScrolled ? "sticky-nav-scrolled" : ""}`}>
                 <div className="container-responsive relative z-20">
-                    <nav className="border-2 border-[#16A349] bg-black/90 backdrop-blur-md px-4 py-4 md:px-6 glitch-box relative overflow-hidden">
+                    <nav className="border-2 border-[#16A349] bg-black p-4 glitch-box relative overflow-hidden">
                         <div className="absolute inset-0 glitch-scan"></div>
                         <div className="flex items-center justify-between gap-4 relative z-10">
                             <a href="#top" className="text-[#F2F2F2] font-black text-lg md:text-2xl uppercase tracking-[0.18em] glitch-text-hover">
                                 CRACKED STUDIOS
                             </a>
 
-                            <div className="hidden md:flex items-center gap-3">
+                            <div className="hidden lg:flex items-center gap-3">
                                 {navLinks.map((link) => (
                                     <a
                                         key={link.label}
@@ -63,18 +72,16 @@ const LandingPage = () => {
                                     </a>
                                 ))}
                                 <a
-                                    href={TERRENO_URL}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
+                                    href="#contact"
                                     className="border-2 border-[#16A349] px-4 py-3 bg-[#16A349] text-black font-black text-sm uppercase tracking-wider glitch-button"
                                 >
-                                    Play Terreno
+                                    Work with us
                                 </a>
                             </div>
 
                             <button
                                 type="button"
-                                className="md:hidden border-2 border-[#16A349] px-4 py-3 bg-black text-[#00FF66] glitch-hover"
+                                className="lg:hidden border-2 border-[#16A349] px-4 py-3 bg-black text-[#00FF66] glitch-hover"
                                 onClick={() => setIsMobileOpen((current) => !current)}
                                 aria-label="Toggle navigation"
                             >
@@ -85,7 +92,7 @@ const LandingPage = () => {
                         </div>
 
                         {isMobileOpen ? (
-                            <div className="md:hidden grid gap-3 mt-4 relative z-10">
+                            <div className="lg:hidden grid gap-3 mt-4 relative z-10">
                                 {navLinks.map((link) => (
                                     <a
                                         key={link.label}
@@ -97,13 +104,11 @@ const LandingPage = () => {
                                     </a>
                                 ))}
                                 <a
-                                    href={TERRENO_URL}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
+                                    href="#contact"
                                     onClick={() => setIsMobileOpen(false)}
                                     className="border-2 border-[#16A349] px-4 py-3 bg-[#16A349] text-black font-black text-sm uppercase tracking-wider"
                                 >
-                                    Play Terreno
+                                    Work with us
                                 </a>
                             </div>
                         ) : null}
@@ -133,7 +138,7 @@ const LandingPage = () => {
                 </div>
 
                 <div className="container-responsive relative z-10 min-h-screen flex flex-col pt-8 md:pt-10">
-                    <div className="flex-1 grid lg:grid-cols-2 gap-8 items-center hero-content-grid">
+                    <div className="flex-1 grid lg:grid-cols-[0.85fr_1.15fr] gap-8 items-center hero-content-grid">
                         <div className="space-y-6 transform -rotate-1 offset-left">
                             <div className="border-4 border-[#16A349] p-8 bg-black cube-container glitch-box relative overflow-hidden">
                                 <div className="absolute inset-0 glitch-scan"></div>
@@ -160,14 +165,21 @@ const LandingPage = () => {
 
                             <div className="border-2 border-[#16A349] p-6 bg-black glitch-box relative overflow-hidden">
                                 <div className="absolute inset-0 glitch-scan"></div>
-                                <p className="text-[#16A349] text-sm font-black uppercase tracking-[0.2em] mb-3 relative z-10">
-                                    The Rig · Eleven Signals running
+                                <p className="text-[#16A349] text-sm font-black uppercase tracking-[0.2em] mb-4 relative z-10">
+                                    What we build
                                 </p>
-                                <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 relative z-10">
-                                    {heroSignals.map((signal, index) => (
-                                        <div key={signal} className={`border-2 ${index % 2 === 0 ? "border-[#16A349]" : "border-[#00FF66]"} p-3 bg-black`}>
-                                            <p className={`text-sm font-black uppercase ${index % 2 === 0 ? "text-[#16A349]" : "text-[#00FF66]"}`}>{signal}</p>
-                                            <p className="text-[#F2F2F2] text-xs font-medium uppercase">Signal Active</p>
+                                <div className="grid gap-3 relative z-10">
+                                    {buildCategories.map((category, index) => (
+                                        <div
+                                            key={category.track}
+                                            className={`border-2 ${index % 2 === 0 ? "border-[#16A349]" : "border-[#00FF66]"} p-3 bg-black`}
+                                        >
+                                            <p className={`text-sm font-black uppercase ${index % 2 === 0 ? "text-[#16A349]" : "text-[#00FF66]"}`}>
+                                                {category.name}
+                                            </p>
+                                            <p className="text-[#B8B8B8] text-xs font-mono uppercase tracking-wide mt-1">
+                                                {category.selectedWork}
+                                            </p>
                                         </div>
                                     ))}
                                 </div>
@@ -185,14 +197,17 @@ const LandingPage = () => {
                                     />
                                 </div>
                                 <p className="text-[#16A349] text-sm md:text-base font-black uppercase tracking-[0.24em] mb-4 relative z-10">
-                                    Kaduna, Nigeria · Live on Celo, Base and Starknet
+                                    Kaduna, Nigeria · Software products, commercial engineering, integrations
                                 </p>
-                                <h1 className="text-5xl md:text-7xl lg:text-8xl font-black leading-none relative z-10 glitch-text">
-                                    <span className="block text-[#00FF66] mb-2 glitch-word" data-text="GAMES THAT LIVE">
-                                        GAMES THAT LIVE
+                                <h1 className="text-[1.875rem] sm:text-4xl md:text-6xl lg:text-6xl xl:text-7xl font-black leading-none tracking-[0.02em] relative z-10 glitch-text">
+                                    <span className="block text-[#00FF66] mb-2 glitch-word" data-text="IDEAS INTO">
+                                        IDEAS INTO
                                     </span>
-                                    <span className="block text-[#16A349] glitch-word" data-text="INSIDE WALLETS.">
-                                        INSIDE WALLETS.
+                                    <span className="block text-[#16A349] glitch-word" data-text="WORKING">
+                                        WORKING
+                                    </span>
+                                    <span className="block text-[#16A349] glitch-word" data-text="PRODUCTS.">
+                                        PRODUCTS.
                                     </span>
                                 </h1>
                             </div>
@@ -200,29 +215,38 @@ const LandingPage = () => {
                             <div className="border-2 border-[#16A349] p-6 bg-black glitch-box description-box relative overflow-hidden">
                                 <div className="absolute inset-0 glitch-scan"></div>
                                 <p className="text-lg md:text-xl text-[#F2F2F2] leading-relaxed font-medium relative z-10">
-                                    Most web3 games ask you to install a wallet, fund it, then play. Every step drops most of the market. We ship games as mini apps inside wallets people already use and have already funded — so the distance between seeing a game and playing it is one tap.
+                                    Cracked Studios builds and operates software across consumer products, games, financial infrastructure, business software and AI.
                                 </p>
-                                <p className="text-lg md:text-xl text-[#00FF66] leading-relaxed font-black mt-4 relative z-10">
-                                    Three live titles. 24,415 players onboarded. Two founders and eleven AI agents.
+                                <p className="text-base md:text-lg text-[#B8B8B8] leading-relaxed font-medium mt-4 relative z-10">
+                                    We combine product thinking, engineering and AI to turn promising ideas into real products — then improve, grow and invest in the ones that prove their value.
                                 </p>
                             </div>
 
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                 <a
-                                    href={TERRENO_URL}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
+                                    href="#contact"
                                     className="border-2 border-[#16A349] px-8 py-4 bg-[#16A349] text-black font-black text-lg uppercase tracking-wider glitch-button relative group overflow-hidden text-center"
                                 >
                                     <div className="absolute inset-0 glitch-scan"></div>
-                                    <span className="relative z-10">PLAY TERRENO</span>
+                                    <span className="relative z-10">WORK WITH US</span>
                                 </a>
                                 <a
                                     href="#products"
                                     className="border-2 border-[#16A349] px-8 py-4 bg-black text-[#00FF66] font-black text-lg uppercase tracking-wider glitch-button-outline relative group overflow-hidden text-center"
                                 >
-                                    <span className="relative z-10">EXPLORE PRODUCTS</span>
+                                    <span className="relative z-10">EXPLORE OUR PRODUCTS</span>
                                 </a>
+                            </div>
+
+                            <div className="flex flex-wrap gap-2">
+                                {capabilityLine.map((item) => (
+                                    <span
+                                        key={item}
+                                        className="border border-[#16A349] px-3 py-2 text-[#F2F2F2] text-xs font-mono uppercase tracking-wider"
+                                    >
+                                        {item}
+                                    </span>
+                                ))}
                             </div>
 
                             <div className="grid grid-cols-2 xl:grid-cols-4 gap-4">
@@ -243,7 +267,7 @@ const LandingPage = () => {
                             </div>
 
                             <p className="text-[#B8B8B8] text-xs font-medium leading-relaxed">
-                                Player counts are per-title unique wallets, not de-duplicated across games. All figures are public on Dune.
+                                Account figures are per-product unique wallets, not de-duplicated across products, and wallets are accounts rather than confirmed individual people. All on-chain figures are public on Dune.
                             </p>
                         </div>
                     </div>
@@ -257,12 +281,50 @@ const LandingPage = () => {
                 </div>
             </section>
 
+            <section id="intro" className="py-20 lg:py-28 bg-black relative overflow-hidden">
+                <div
+                    className="absolute inset-0"
+                    style={{
+                        backgroundImage: `
+                        linear-gradient(#16A349 1px, transparent 1px),
+                        linear-gradient(90deg, #16A349 1px, transparent 1px)
+                    `,
+                        backgroundSize: "48px 48px",
+                        opacity: 0.08,
+                        transform: "rotate(-0.2deg)",
+                    }}
+                ></div>
+
+                <div className="container-responsive relative z-10">
+                    <div className="border-4 border-[#16A349] p-8 md:p-10 bg-black glitch-box relative overflow-hidden">
+                        <div className="absolute inset-0 glitch-scan"></div>
+                        <h2 className="text-2xl sm:text-3xl md:text-5xl font-black mb-6 text-[#F2F2F2] break-words relative z-10 glitch-text">
+                            WE&apos;RE BUILDING A COMPANY THAT CAN <span className="text-[#16A349] glitch-word" data-text="KEEP BUILDING">KEEP BUILDING</span>.
+                        </h2>
+                        <div className="grid lg:grid-cols-3 gap-6 relative z-10">
+                            <p className="text-[#F2F2F2] text-base md:text-lg font-medium">
+                                We don&apos;t want to ship ideas and move on. We want to build useful software, get it into the hands of real people, learn from what happens, and create products that can sustain themselves.
+                            </p>
+                            <p className="text-[#B8B8B8] text-base md:text-lg font-medium">
+                                Some products will become businesses. Some will teach us something worth carrying forward. We bring the same discipline to both: make it work, put it in the world, measure what matters, and earn the right to do more.
+                            </p>
+                            <p className="text-[#00FF66] text-base md:text-lg font-black">
+                                AI helps us do more with a lean team. Product judgment, engineering quality and real-world results decide what deserves to grow.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
             <div className="relative">
+                <WhatWeBuild />
                 <ProductsShowcase />
-                <RigShowcase />
+                <WhatWeDo />
+                <HowWeWork />
+                <ValueModel />
                 <ProofOfWork />
-                <HumanTeam />
-                <MarketOpportunity />
+                <About />
+                <Contact />
             </div>
 
             </main>
@@ -278,23 +340,26 @@ const LandingPage = () => {
                                 className="w-32 h-32"
                             />
                         </div>
-                        <div className="grid md:grid-cols-3 gap-8 relative z-10">
+                        <div className="grid md:grid-cols-4 gap-8 relative z-10">
                             <div>
-                                <h2 className="text-4xl md:text-5xl font-black mb-4 text-[#F2F2F2] glitch-text">
+                                <h2 className="text-3xl md:text-4xl font-black mb-4 text-[#F2F2F2] glitch-text">
                                     CRACKED STUDIOS
                                 </h2>
                                 <p className="text-[#00FF66] text-lg font-black uppercase mb-2">
-                                    Games that live inside wallets.
+                                    Ideas into working products.
+                                </p>
+                                <p className="text-[#B8B8B8] text-sm font-medium mb-3">
+                                    Software products · Commercial engineering · Integrations
                                 </p>
                                 <p className="text-[#F2F2F2] text-base font-medium">
-                                    Kaduna, Nigeria · Building for global players
+                                    Kaduna, Nigeria · Building for global users
                                 </p>
                             </div>
 
                             <div>
                                 <p className="text-[#16A349] text-lg font-black uppercase mb-4">PRODUCTS</p>
                                 <div className="grid gap-3">
-                                    <a href={TERRENO_URL} target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
+                                    <a href="https://terreno.world" target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
                                         Terreno
                                     </a>
                                     <a href="https://blokaz.xyz" target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
@@ -304,13 +369,40 @@ const LandingPage = () => {
                                         Nukko
                                     </a>
                                     <span className="text-[#B8B8B8] font-medium">
-                                        LootGrid <span className="text-xs font-mono uppercase">· in production</span>
+                                        LootGrid <span className="text-xs font-mono uppercase">· in development</span>
                                     </span>
-                                    <a href="https://otterpay.xyz" target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        Otterpay
+                                    <span className="text-[#B8B8B8] font-medium">
+                                        Remesso <span className="text-xs font-mono uppercase">· in testing</span>
+                                    </span>
+                                    <span className="text-[#B8B8B8] font-medium">
+                                        ASAPCelo <span className="text-xs font-mono uppercase">· in testing</span>
+                                    </span>
+                                    <span className="text-[#B8B8B8] font-medium">
+                                        PAYE <span className="text-xs font-mono uppercase">· pilot</span>
+                                    </span>
+                                    <a href="#products" className="text-[#00FF66] font-medium hover:text-[#F2F2F2]">
+                                        All products →
                                     </a>
-                                    <a href="https://noahprotocol.xyz" target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        Noah Protocol
+                                </div>
+                            </div>
+
+                            <div>
+                                <p className="text-[#16A349] text-lg font-black uppercase mb-4">COMPANY</p>
+                                <div className="grid gap-3">
+                                    <a href="#what-we-do" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
+                                        What We Do
+                                    </a>
+                                    <a href="#how-we-work" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
+                                        How We Work
+                                    </a>
+                                    <a href="#proof" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
+                                        Proof of Work
+                                    </a>
+                                    <a href="#about" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
+                                        About
+                                    </a>
+                                    <a href="#contact" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
+                                        Contact
                                     </a>
                                 </div>
                             </div>
@@ -344,15 +436,14 @@ const LandingPage = () => {
 
                     <div className="border-t-2 border-[#16A349] pt-8 text-center">
                         <p className="text-[#16A349] font-black text-lg uppercase mb-2">
-                            © 2026 CRACKED STUDIOS · BUILT WITH THE RIG
+                            © 2026 CRACKED STUDIOS
                         </p>
                         <p className="text-[#F2F2F2] font-medium">
-                            Three live titles. Everything we have built is listed above, including the things we stopped.
+                            Every product we have built is listed on this page with its actual status — including the ones we stopped.
                         </p>
                     </div>
                 </div>
             </footer>
-
 
             <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Bungee+Shade&family=Orbitron:wght@400;500;600;700;800;900&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap');

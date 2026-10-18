@@ -1,46 +1,86 @@
 # Cracked Studios
 
-> A web3 game studio in Kaduna, Nigeria, shipping games that live inside wallets. Games are distributed as mini apps inside wallets people already use and have already funded — MiniPay on Celo, Nimiq Pay on Base — so the distance between seeing a game and playing it is one tap. Two founders and eleven AI agents.
+> A software product company in Kaduna, Nigeria. We build and operate software across consumer products, games, financial infrastructure, business software and AI — combining product thinking, engineering and AI-assisted execution to turn promising ideas into real products, then improving, growing and investing in the ones that prove their value. We earn revenue through commercial software and integration work while developing products and intellectual property we own.
 
+Tagline: Ideas into working products.
 Site: https://crackedstudios.xyz
 Contact: support@crackedstudios.xyz
 
+## What we build
+
+Four categories:
+
+- Consumer products — games, interactive products and useful everyday applications. Selected work: Terreno, Blokaz, Nukko, LootGrid / Hide Hunt.
+- Financial software and infrastructure — payment flows, wallet experiences, integrations and infrastructure that help applications move value. Selected work: Remesso, ASAPCelo.
+- Business software and integrations — internal tools, workflow applications and customer-facing systems. Selected work: PAYE and selected integration projects.
+- AI and automation — AI-powered features where they solve a real problem, plus AI throughout our own development process.
+
+## What we do for clients
+
+- Product development — discovery, product definition, design, engineering, launch and iteration.
+- Commercial software — internal tools, workflow applications, dashboards, customer-facing experiences.
+- Integrations and infrastructure — connecting products, payment systems, APIs, wallets and business workflows.
+- AI-enabled workflows — building AI into a product or process where it provides measurable value.
+- Product partnerships — acting as the technical partner for teams designing, building, launching or improving a product.
+
 ## Key figures
 
-All figures are public on Dune. Player counts are per-title unique wallets and are not de-duplicated across games.
+On-chain figures are public on Dune. Account figures are per-product unique wallets, are not de-duplicated across products, and wallets are accounts rather than confirmed individual people. Grants and prizes are recognition, not revenue.
 
-- 24,415 players onboarded across Blokaz and Nukko
+- 8 products shipped into the market
+- 24,415 accounts onboarded across Blokaz and Nukko
 - 101,112 on-chain transactions generated
 - 3 chains with live mainnet deployments (Celo, Base, Starknet)
-- 11 AI agents ("Signals") running the studio's internal operating system, The Rig
+- 5,622 plots on the live Terreno world map
 - 100+ developers mentored across Africa
-- ~$200 monthly operating cost
+- 11 AI agents ("Signals") in The Rig, our internal operating system
 
-## Live games
+## Live products
 
-- [Terreno](https://terreno.world): Competitive land grab on a map of the real world. 5,622 plots on one shared world map; every plot is owned, priced by the market and always for sale. Prices double on every sale and idle land decays. Base Mainnet, USDC, Nimiq Pay mini app. Live since August 2026.
-- [Blokaz](https://blokaz.xyz): Provably fair on-chain block puzzle with USDC prize pools. Every session is committed on-chain before play begins. Celo Mainnet, distributed through MiniPay. 17,002 players, 70,864 transactions.
-- [Nukko](https://nukko.xyz): Planet drop merge game with on-chain leaderboards. Celo Mainnet, built for MiniPay. 7,413 players, 30,248 transactions, 13,960 games played.
+- [Terreno](https://terreno.world): A competitive, map-based land grab played on a model of the real world. 5,622 plots on one shared world map; every plot is owned, priced by the market and always for sale. Prices double on every sale and idle land decays. Base Mainnet, USDC, Nimiq Pay mini app. Live since August 2026. Category: Consumer · Games.
+- [Blokaz](https://blokaz.xyz): A competitive block puzzle built for fast, accessible play. Every session is committed on-chain before play begins. Celo Mainnet, distributed as a MiniPay mini app. 17,002 accounts, 70,864 transactions. Category: Consumer · Games.
+- [Nukko](https://nukko.xyz): An arcade-style experience built around scores, competition and on-chain leaderboards. Celo Mainnet, built for MiniPay. 7,413 accounts, 30,248 transactions, 13,960 games played. Category: Consumer · Games.
 
-## In production
+## In development
 
-- LootGrid: A 3D search-and-deduce game played in the browser. Search a location, collect clues, work out where the day's hidden item is. Prototype in progress.
-- Neon Sentinel: Second 3D title. Designed and scoped, currently paused.
+Being built or in testing. Not open to the public.
+
+- LootGrid / Hide Hunt: A browser-first search-and-deduce experience set in a detailed Nigerian family home, built around observation, clues and discovery. Prototype in progress. Category: Consumer · Interactive Experiences.
+- Remesso: Payment infrastructure exploring how agents and applications can make programmable stablecoin payments. In testing. Category: Financial Software · AI Agents.
+- ASAPCelo: A payment SDK exploring simpler onboarding and seedless wallet experiences for applications. In testing. Category: Financial Infrastructure · Developer Tools.
+- PAYE: Payroll tax-compliance software for public-sector payroll workflows — reconciliation, filing and audit trails. In pilot. Category: Business Software.
 - Terreno maps 2–8: Seven continent maps already built, gated behind a runtime switch. Each opens as its own land rush.
 
-## Shipped, now shelved
+## Paused
 
-Finished builds no longer being developed.
+- Neon Sentinel: Second 3D title. Designed and scoped, paused until production capacity allows.
 
-- Tweetle: On-chain prediction mini-game. 16,595 contract interactions, 2,811 games created, roughly 98 transactions per player. Exceptional engagement, no distribution.
+## Selected experiments (archived)
+
+Finished builds no longer under active development. Listed as history, not as current offerings.
+
+- Tweetle: On-chain prediction mini-game. 16,595 contract interactions, 2,811 games created, roughly 98 interactions per account. Exceptional engagement, no distribution — the lesson behind every launch since.
 - [Uzoza](https://uzoza.xyz): AI facial analysis with on-chain score minting, Base Mainnet.
-- [Otterpay](https://otterpay.xyz): Yield-bearing payments app on Starknet Mainnet. Idle balances auto-earn through Vesu, fully gasless, social login.
+- [Otterpay](https://otterpay.xyz): Yield-bearing payments app on Starknet Mainnet. Idle balances auto-earn through Vesu, fully gasless, social login. The payment work continues in Remesso and ASAPCelo.
 - [BitDrum](https://bitdrum.xyz): Vault-backed BTC prediction markets with one-minute resolution, Somnia testnet.
 - [Noah Protocol](https://noahprotocol.xyz): ZK identity — verify once, use everywhere, no PII stored. Starknet and Avalanche testnet. 7th place, Starknet Re{define} Privacy Track 2025.
 
-## The Rig
+## How we work
 
-Eleven AI agents, called Signals, run continuously alongside the two founders: Vanta (revenue intelligence), Flare (marketing and content), Echo (community), Prism (analytics), Forge (engineering support), Thread (sales and partnerships), Vault (business operations), Static (ideation), Circuit (product recommendations), Ink (editorial), Spark (marketing strategy). Every Signal reads from a shared knowledge base, The Stack, and writes outputs that other Signals consume.
+1. Find a real problem — understand who has it, how they solve it today, and why a better solution matters.
+2. Build the smallest useful product — focus on the core job rather than an oversized feature list.
+3. Ship into reality — put the product in front of users or customers as early as is responsible.
+4. Measure what matters — repeat usage, customer value, revenue, reliability, cost of delivery.
+5. Invest based on evidence — improve what shows promise, change direction when the evidence calls for it, stop work that no longer earns its place.
+
+### The Rig
+
+The Rig is our internal AI-assisted operating system. Eleven agents, called Signals, help a small team coordinate research, engineering, testing, documentation and operations across products: Vanta (revenue intelligence), Flare (marketing and content), Echo (community), Prism (analytics), Forge (engineering support), Thread (sales and partnerships), Vault (business operations), Static (ideation), Circuit (product recommendations), Ink (editorial), Spark (marketing strategy). Every Signal reads from a shared knowledge base and writes outputs the others consume. It is an internal capability, not a product we sell, and not a substitute for strong products or real customer value.
+
+## Two ways we build value
+
+- Commercial software and integration work — clearly scoped projects, integrations and technical problem-solving for clients and partners. Generates revenue, builds relationships, and strengthens capabilities we reuse in our own products.
+- Owned products and intellectual property — products we build and operate, earning through subscriptions, usage fees, licensing, transaction fees, publishing arrangements or revenue share depending on the product.
 
 ## Team
 
@@ -49,7 +89,7 @@ Eleven AI agents, called Signals, run continuously alongside the two founders: V
 
 ## Recognition
 
-Grant funding from Celo Prezenti. Hackathon wins and placements with Starknet, Avalanche, Chainlink, Masa, Filecoin via BlockHeaderWeb3, ConsenSys, JP Morgan Onyx, and CoLab × DFS Kaduna (Gates Foundation-sponsored). Ranked top 0.1% globally on OnlyDust.
+Grant funding from Celo Prezenti. Hackathon wins and placements with Starknet, Avalanche, Chainlink, Masa, Filecoin via BlockHeaderWeb3, ConsenSys, JP Morgan Onyx, and CoLab × DFS Kaduna (Gates Foundation-sponsored). Ranked top 0.1% globally on OnlyDust. These are recognition and grant funding — not revenue, and not investment.
 
 ## Links
 
