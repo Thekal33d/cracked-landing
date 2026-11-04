@@ -9,6 +9,7 @@ import ProofOfWork from "../components/landingpage/ProofOfWork";
 import About from "../components/landingpage/About";
 import Contact from "../components/landingpage/Contact";
 import { buildCategories } from "../data/capabilities";
+import { products } from "../data/products";
 import { TwitterIcon } from "../components/BrutalistIcons";
 
 const heroStats = [
@@ -359,27 +360,13 @@ const LandingPage = () => {
                             <div>
                                 <p className="text-[#16A349] text-lg font-black uppercase mb-4">PRODUCTS</p>
                                 <div className="grid gap-3">
-                                    <a href="https://terreno.world" target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        Terreno
-                                    </a>
-                                    <a href="https://blokaz.xyz" target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        Blokaz
-                                    </a>
-                                    <a href="https://nukko.xyz" target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        Nukko
-                                    </a>
-                                    <span className="text-[#B8B8B8] font-medium">
-                                        LootGrid <span className="text-xs font-mono uppercase">· in development</span>
-                                    </span>
-                                    <span className="text-[#B8B8B8] font-medium">
-                                        Remesso <span className="text-xs font-mono uppercase">· in testing</span>
-                                    </span>
-                                    <span className="text-[#B8B8B8] font-medium">
-                                        ASAPCelo <span className="text-xs font-mono uppercase">· in testing</span>
-                                    </span>
-                                    <span className="text-[#B8B8B8] font-medium">
-                                        PAYE <span className="text-xs font-mono uppercase">· pilot</span>
-                                    </span>
+                                    {products
+                                        .filter((product) => product.stage === "LIVE" && product.prominence !== "secondary" && product.url)
+                                        .map((product) => (
+                                            <a key={product.name} href={product.url!} target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
+                                                {product.name}
+                                            </a>
+                                        ))}
                                     <a href="#products" className="text-[#00FF66] font-medium hover:text-[#F2F2F2]">
                                         All products →
                                     </a>
@@ -439,7 +426,7 @@ const LandingPage = () => {
                             © 2026 CRACKED STUDIOS
                         </p>
                         <p className="text-[#F2F2F2] font-medium">
-                            Every product we have built is listed on this page with its actual status — including the ones we stopped.
+                            Ideas into working products. Built in Kaduna, used around the world.
                         </p>
                     </div>
                 </div>

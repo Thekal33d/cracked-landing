@@ -10,9 +10,9 @@ Contact: support@crackedstudios.xyz
 
 Four categories:
 
-- Consumer products — games, interactive products and useful everyday applications. Selected work: Terreno, Blokaz, Nukko, LootGrid / Hide Hunt.
-- Financial software and infrastructure — payment flows, wallet experiences, integrations and infrastructure that help applications move value. Selected work: Remesso, ASAPCelo.
-- Business software and integrations — internal tools, workflow applications and customer-facing systems. Selected work: PAYE and selected integration projects.
+- Consumer products — games, interactive products and useful everyday applications. Selected work: Blokaz, Nukko, LootGrid / Hide Hunt.
+- Financial software and infrastructure — payment flows, wallet experiences, integrations and infrastructure that help applications move value. Selected work: Remesso, Bitdrum, ASAPCelo.
+- Business software and integrations — internal tools, workflow applications and customer-facing systems. Selected work: workflow integrations.
 - AI and automation — AI-powered features where they solve a real problem, plus AI throughout our own development process.
 
 ## What we do for clients
@@ -31,13 +31,14 @@ On-chain figures are public on Dune. Account figures are per-product unique wall
 - 24,415 accounts onboarded across Blokaz and Nukko
 - 101,112 on-chain transactions generated
 - 3 chains with live mainnet deployments (Celo, Base, Starknet)
-- 5,622 plots on the live Terreno world map
+- 5 live products
 - 100+ developers mentored across Africa
 - 11 AI agents ("Signals") in The Rig, our internal operating system
 
-## Live products
+## Featured live products
 
-- [Terreno](https://terreno.world): A competitive, map-based land grab played on a model of the real world. 5,622 plots on one shared world map; every plot is owned, priced by the market and always for sale. Prices double on every sale and idle land decays. Base Mainnet, USDC, Nimiq Pay mini app. Live since August 2026. Category: Consumer · Games.
+- [Remesso](https://remesso.xyz): Scheduled payments that run weekly or monthly from your wallet. Only payments you authorise can move, and you can pause or cancel at any time. Available in MiniPay. Live. Category: Financial Software · Payments.
+- [Bitdrum](https://bitdrum.xyz): A Bitcoin wallet connector for AI assistants over MCP. Pay people through Lightning in sats or Bitcoin USD. Approve with your passkey or set limits for automatic payments to trusted payees. Open source. Live. Category: Financial Software · AI Tools.
 - [Blokaz](https://blokaz.xyz): A competitive block puzzle built for fast, accessible play. Every session is committed on-chain before play begins. Celo Mainnet, distributed as a MiniPay mini app. 17,002 accounts, 70,864 transactions. Category: Consumer · Games.
 - [Nukko](https://nukko.xyz): An arcade-style experience built around scores, competition and on-chain leaderboards. Celo Mainnet, built for MiniPay. 7,413 accounts, 30,248 transactions, 13,960 games played. Category: Consumer · Games.
 
@@ -46,23 +47,21 @@ On-chain figures are public on Dune. Account figures are per-product unique wall
 Being built or in testing. Not open to the public.
 
 - LootGrid / Hide Hunt: A browser-first search-and-deduce experience set in a detailed Nigerian family home, built around observation, clues and discovery. Prototype in progress. Category: Consumer · Interactive Experiences.
-- Remesso: Payment infrastructure exploring how agents and applications can make programmable stablecoin payments. In testing. Category: Financial Software · AI Agents.
 - ASAPCelo: A payment SDK exploring simpler onboarding and seedless wallet experiences for applications. In testing. Category: Financial Infrastructure · Developer Tools.
-- PAYE: Payroll tax-compliance software for public-sector payroll workflows — reconciliation, filing and audit trails. In pilot. Category: Business Software.
-- Terreno maps 2–8: Seven continent maps already built, gated behind a runtime switch. Each opens as its own land rush.
 
-## Paused
+## More projects
 
+- [Terreno](https://terreno.world): A competitive, map-based land grab on Base Mainnet. Live. Category: Consumer · Games.
+- Terreno maps 2–8: Seven continent maps already built, in development for scheduled release.
 - Neon Sentinel: Second 3D title. Designed and scoped, paused until production capacity allows.
 
-## Selected experiments (archived)
+## Earlier experiments (archived)
 
 Finished builds no longer under active development. Listed as history, not as current offerings.
 
 - Tweetle: On-chain prediction mini-game. 16,595 contract interactions, 2,811 games created, roughly 98 interactions per account. Exceptional engagement, no distribution — the lesson behind every launch since.
 - [Uzoza](https://uzoza.xyz): AI facial analysis with on-chain score minting, Base Mainnet.
 - [Otterpay](https://otterpay.xyz): Yield-bearing payments app on Starknet Mainnet. Idle balances auto-earn through Vesu, fully gasless, social login. The payment work continues in Remesso and ASAPCelo.
-- [BitDrum](https://bitdrum.xyz): Vault-backed BTC prediction markets with one-minute resolution, Somnia testnet.
 - [Noah Protocol](https://noahprotocol.xyz): ZK identity — verify once, use everywhere, no PII stored. Starknet and Avalanche testnet. 7th place, Starknet Re{define} Privacy Track 2025.
 
 ## How we work

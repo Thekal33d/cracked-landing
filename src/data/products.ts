@@ -8,6 +8,8 @@ export interface Product {
     stage: ProductStage;
     /** Badge copy — the honest, specific state of the build. */
     status: string;
+    /** Secondary projects are available in the collapsed portfolio list. */
+    prominence?: "secondary";
     track: ProductTrack;
     chain: string | null;
     category: string | null;
@@ -24,6 +26,7 @@ export const products: Product[] = [
         name: "Terreno",
         stage: "LIVE",
         status: "LIVE",
+        prominence: "secondary",
         track: "consumer",
         chain: "Base Mainnet",
         category: "Consumer · Games",
@@ -74,16 +77,29 @@ export const products: Product[] = [
     },
     {
         name: "Remesso",
-        stage: "IN DEVELOPMENT",
-        status: "IN TESTING",
+        stage: "LIVE",
+        status: "LIVE",
         track: "financial",
         chain: null,
-        category: "Financial Software · AI Agents",
-        url: null,
-        tagline: "Payment infrastructure for programmable stablecoin payments.",
+        category: "Financial Software · Payments",
+        url: "https://remesso.xyz",
+        tagline: "Send money home, on a schedule.",
         description:
-            "An exploration of how agents and applications can initiate, authorise and settle stablecoin payments on their own — with the controls a real payment flow needs. In testing, not yet open.",
-        metrics: "In development · testing with internal flows",
+            "Set up a recurring payment in your wallet and let it run weekly or monthly. Only the payments you authorise can move, and you can pause or cancel at any time.",
+        metrics: "Weekly or monthly payments · MiniPay",
+    },
+    {
+        name: "Bitdrum",
+        stage: "LIVE",
+        status: "LIVE",
+        track: "financial",
+        chain: "Bitcoin · Lightning",
+        category: "Financial Software · AI Tools",
+        url: "https://bitdrum.xyz",
+        tagline: "Bitcoin payments for your AI assistant, with you in control.",
+        description:
+            "Connect a Bitcoin wallet to Claude over MCP to pay people through Lightning in sats or Bitcoin USD. Approve with your passkey, or set limits for automatic payments to trusted payees.",
+        metrics: "MCP connector · Passkey approvals · Open source",
     },
     {
         name: "ASAPCelo",
@@ -99,22 +115,10 @@ export const products: Product[] = [
         metrics: "In development · testing with internal flows",
     },
     {
-        name: "PAYE",
-        stage: "IN DEVELOPMENT",
-        status: "PILOT",
-        track: "business",
-        chain: null,
-        category: "Business Software",
-        url: null,
-        tagline: "Payroll tax-compliance software for public-sector payroll workflows.",
-        description:
-            "Built around the actual process the people doing the work follow — reconciliation, filing and audit trails that hold up. In pilot with a deployment partner.",
-        metrics: "Pilot deployment",
-    },
-    {
         name: "Terreno maps 2–8",
         stage: "IN DEVELOPMENT",
         status: "BUILT",
+        prominence: "secondary",
         track: "consumer",
         chain: "Base Mainnet",
         category: "Consumer · Games",
@@ -171,19 +175,6 @@ export const products: Product[] = [
         tagline: "Yield-bearing payments app.",
         description:
             "Idle balances auto-earn through Vesu, fully gasless, social login. Shipped and reachable, no longer under active development — the payment work continues in Remesso and ASAPCelo.",
-        metrics: null,
-    },
-    {
-        name: "BitDrum",
-        stage: "ARCHIVED",
-        status: "ARCHIVED",
-        track: "financial",
-        chain: "Somnia testnet",
-        category: "Financial Software",
-        url: "https://bitdrum.xyz",
-        tagline: "Vault-backed BTC prediction markets with one-minute resolution.",
-        description:
-            "A protocol-owned vault is the counterparty for every trade. Technically proven on testnet, parked.",
         metrics: null,
     },
     {

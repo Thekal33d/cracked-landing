@@ -17,7 +17,7 @@ export const buildCategories: BuildCategory[] = [
         tagline: "Digital experiences people return to.",
         description:
             "Games and interactive products, plus useful everyday applications. We build around a clear user experience, engaging interactions, and a reason to come back.",
-        selectedWork: "Terreno · Blokaz · Nukko · LootGrid / Hide Hunt",
+        selectedWork: "Blokaz · Nukko · LootGrid / Hide Hunt",
         cta: { label: "Explore consumer products", href: "#products" },
     },
     {
@@ -26,7 +26,7 @@ export const buildCategories: BuildCategory[] = [
         tagline: "Tools that help applications move value.",
         description:
             "Payment flows, wallet experiences, integrations and infrastructure that make payments, digital assets and financial workflows more useful, accessible and programmable.",
-        selectedWork: "Remesso · ASAPCelo",
+        selectedWork: "Remesso · Bitdrum · ASAPCelo",
         cta: { label: "Explore financial software", href: "#products" },
     },
     {
@@ -35,7 +35,7 @@ export const buildCategories: BuildCategory[] = [
         tagline: "Software that removes friction from real work.",
         description:
             "Internal tools, workflow applications and customer-facing systems that help organisations connect what they already run and get important work done with less friction.",
-        selectedWork: "PAYE · selected integration projects",
+        selectedWork: "Workflow integrations",
         cta: { label: "Discuss a project", href: "#contact" },
     },
     {

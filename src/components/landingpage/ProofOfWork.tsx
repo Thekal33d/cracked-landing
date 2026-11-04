@@ -1,4 +1,5 @@
 import CountUpValue from "../CountUpValue";
+import { products } from "../../data/products";
 
 // TODO: swap for the public Blokaz dashboard URL once it is published.
 const DUNE_URL = "https://dune.com/samueltheanalysts";
@@ -8,7 +9,7 @@ const stats = [
     { end: 24415, label: "Accounts onboarded across Blokaz and Nukko", prefix: "", suffix: "" },
     { end: 101112, label: "Contract interactions generated", prefix: "", suffix: "" },
     { end: 3, label: "Chains with live mainnet deployments", prefix: "", suffix: "" },
-    { end: 5622, label: "Plots on the live Terreno world map", prefix: "", suffix: "" },
+    { end: products.filter((product) => product.stage === "LIVE").length, label: "Live products you can use today", prefix: "", suffix: "" },
     { end: 100, label: "Developers mentored across Africa", prefix: "", suffix: "+" },
 ];
 
