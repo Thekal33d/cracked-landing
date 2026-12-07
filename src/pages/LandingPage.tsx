@@ -9,14 +9,13 @@ import ProofOfWork from "../components/landingpage/ProofOfWork";
 import About from "../components/landingpage/About";
 import Contact from "../components/landingpage/Contact";
 import { buildCategories } from "../data/capabilities";
-import { products } from "../data/products";
-import { TwitterIcon } from "../components/BrutalistIcons";
+import SiteFooter from "../components/SiteFooter";
 
 const heroStats = [
     { value: 8, label: "Products shipped into the market", prefix: "", suffix: "" },
     { value: 24415, label: "Accounts onboarded across live products", prefix: "", suffix: "" },
-    { value: 101112, label: "On-chain transactions generated", prefix: "", suffix: "" },
-    { value: 3, label: "Chains with live mainnet deployments", prefix: "", suffix: "" },
+    { value: 5, label: "Live products people use today", prefix: "", suffix: "" },
+    { value: 100, label: "Developers mentored across Africa", prefix: "", suffix: "+" },
 ];
 
 const capabilityLine = [
@@ -41,6 +40,7 @@ const LandingPage = () => {
 
     const navLinks = [
         { label: "Products", href: "#products" },
+        { label: "Event Payments", href: "/event-payments" },
         { label: "What We Do", href: "#what-we-do" },
         { label: "How We Work", href: "#how-we-work" },
         { label: "About", href: "#about" },
@@ -62,19 +62,19 @@ const LandingPage = () => {
                                 CRACKED STUDIOS
                             </a>
 
-                            <div className="hidden lg:flex items-center gap-3">
+                            <div className="hidden lg:flex items-center gap-2">
                                 {navLinks.map((link) => (
                                     <a
                                         key={link.label}
                                         href={link.href}
-                                        className="border-2 border-[#16A349] px-4 py-3 bg-black text-[#00FF66] font-black text-sm uppercase tracking-wider glitch-text-hover"
+                                        className="border-2 border-[#16A349] px-3 py-3 bg-black text-[#00FF66] font-black text-xs xl:text-sm uppercase tracking-wider whitespace-nowrap glitch-text-hover"
                                     >
                                         {link.label}
                                     </a>
                                 ))}
                                 <a
                                     href="#contact"
-                                    className="border-2 border-[#16A349] px-4 py-3 bg-[#16A349] text-black font-black text-sm uppercase tracking-wider glitch-button"
+                                    className="border-2 border-[#16A349] px-3 py-3 bg-[#16A349] text-black font-black text-xs xl:text-sm uppercase tracking-wider whitespace-nowrap glitch-button"
                                 >
                                     Work with us
                                 </a>
@@ -198,7 +198,7 @@ const LandingPage = () => {
                                     />
                                 </div>
                                 <p className="text-[#16A349] text-sm md:text-base font-black uppercase tracking-[0.24em] mb-4 relative z-10">
-                                    Kaduna, Nigeria · Software products, commercial engineering, integrations
+                                    Kaduna, Nigeria · Software products, event payments, commercial engineering
                                 </p>
                                 <h1 className="text-[1.875rem] sm:text-4xl md:text-6xl lg:text-6xl xl:text-7xl font-black leading-none tracking-[0.02em] relative z-10 glitch-text">
                                     <span className="block text-[#00FF66] mb-2 glitch-word" data-text="IDEAS INTO">
@@ -268,7 +268,7 @@ const LandingPage = () => {
                             </div>
 
                             <p className="text-[#B8B8B8] text-xs font-medium leading-relaxed">
-                                Account figures are per-product unique wallets, not de-duplicated across products, and wallets are accounts rather than confirmed individual people. All on-chain figures are public on Dune.
+                                Account figures are per-product unique accounts across Blokaz and Nukko, not de-duplicated across products. Usage figures for each product are in Proof of Work below.
                             </p>
                         </div>
                     </div>
@@ -330,107 +330,7 @@ const LandingPage = () => {
 
             </main>
 
-            <footer className="relative bg-black py-20">
-                <div className="container-responsive">
-                    <div className="border-4 border-[#16A349] p-10 mb-8 bg-black relative glitch-box">
-                        <div className="absolute inset-0 glitch-scan"></div>
-                        <div className="absolute top-8 right-8 opacity-5 watermark-flicker">
-                            <img
-                                src="/assets/svg/watermark-black-white.svg"
-                                alt=""
-                                className="w-32 h-32"
-                            />
-                        </div>
-                        <div className="grid md:grid-cols-4 gap-8 relative z-10">
-                            <div>
-                                <h2 className="text-3xl md:text-4xl font-black mb-4 text-[#F2F2F2] glitch-text">
-                                    CRACKED STUDIOS
-                                </h2>
-                                <p className="text-[#00FF66] text-lg font-black uppercase mb-2">
-                                    Ideas into working products.
-                                </p>
-                                <p className="text-[#B8B8B8] text-sm font-medium mb-3">
-                                    Software products · Commercial engineering · Integrations
-                                </p>
-                                <p className="text-[#F2F2F2] text-base font-medium">
-                                    Kaduna, Nigeria · Building for global users
-                                </p>
-                            </div>
-
-                            <div>
-                                <p className="text-[#16A349] text-lg font-black uppercase mb-4">PRODUCTS</p>
-                                <div className="grid gap-3">
-                                    {products
-                                        .filter((product) => product.stage === "LIVE" && product.prominence !== "secondary" && product.url)
-                                        .map((product) => (
-                                            <a key={product.name} href={product.url!} target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                                {product.name}
-                                            </a>
-                                        ))}
-                                    <a href="#products" className="text-[#00FF66] font-medium hover:text-[#F2F2F2]">
-                                        All products →
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div>
-                                <p className="text-[#16A349] text-lg font-black uppercase mb-4">COMPANY</p>
-                                <div className="grid gap-3">
-                                    <a href="#what-we-do" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        What We Do
-                                    </a>
-                                    <a href="#how-we-work" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        How We Work
-                                    </a>
-                                    <a href="#proof" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        Proof of Work
-                                    </a>
-                                    <a href="#about" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        About
-                                    </a>
-                                    <a href="#contact" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        Contact
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div>
-                                <p className="text-[#16A349] text-lg font-black uppercase mb-4">CONNECT</p>
-                                <div className="grid gap-3">
-                                    <a href="https://x.com/TweetleHQ" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        <TwitterIcon className="w-5 h-5" color="currentColor" />
-                                        Twitter/X
-                                    </a>
-                                    <a href="https://github.com/Crackedstudio/" target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        GitHub
-                                    </a>
-                                    <a href="https://t.me/+sRQ1KKINUzlhZjc8" target="_blank" rel="noopener noreferrer" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        Telegram
-                                    </a>
-                                    <a href="mailto:support@crackedstudios.xyz" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        support@crackedstudios.xyz
-                                    </a>
-                                    <a href="mailto:otaiki@crackedstudios.xyz" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        otaiki@crackedstudios.xyz
-                                    </a>
-                                    <a href="mailto:eagle@crackedstudios.xyz" className="text-[#F2F2F2] font-medium hover:text-[#00FF66]">
-                                        eagle@crackedstudios.xyz
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div className="border-t-2 border-[#16A349] pt-8 text-center">
-                        <p className="text-[#16A349] font-black text-lg uppercase mb-2">
-                            © 2026 CRACKED STUDIOS
-                        </p>
-                        <p className="text-[#F2F2F2] font-medium">
-                            Ideas into working products. Built in Kaduna, used around the world.
-                        </p>
-                    </div>
-                </div>
-            </footer>
+            <SiteFooter />
 
             <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Bungee+Shade&family=Orbitron:wght@400;500;600;700;800;900&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap');

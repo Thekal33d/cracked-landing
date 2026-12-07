@@ -4,6 +4,7 @@ const statusStyles: Record<string, string> = {
     LIVE: "border-[#00FF66] bg-[#00FF66] text-black",
     "IN DEVELOPMENT": "border-[#16A349] bg-[#16A349] text-black",
     "IN TESTING": "border-[#16A349] bg-[#16A349] text-black",
+    "IN PILOT": "border-[#00FF66] bg-black text-[#00FF66]",
     BUILT: "border-[#16A349] bg-black text-[#16A349]",
     PAUSED: "border-[#16A349] bg-black text-[#16A349]",
     ARCHIVED: "border-[#B8B8B8] bg-black text-[#B8B8B8]",

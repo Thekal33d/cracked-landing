@@ -26,7 +26,7 @@ export const buildCategories: BuildCategory[] = [
         tagline: "Tools that help applications move value.",
         description:
             "Payment flows, wallet experiences, integrations and infrastructure that make payments, digital assets and financial workflows more useful, accessible and programmable.",
-        selectedWork: "Remesso · Bitdrum · ASAPCelo",
+        selectedWork: "Event Payments · Remesso · Bitdrum",
         cta: { label: "Explore financial software", href: "#products" },
     },
     {

@@ -22,6 +22,31 @@ const routes = [
         out: "index.html",
     },
     {
+        path: "/event-payments",
+        out: "event-payments/index.html",
+        title: "Cashless Event Payments — Cracked Studios",
+        description:
+            "Cashless payments for events in Nigeria. Attendees pay with a reusable tap card, vendors take payment on a phone even offline, and organisers get one settlement after the event.",
+    },
+    {
+        path: "/terms",
+        out: "terms/index.html",
+        title: "Terms of Service — Cracked Studios",
+        description: "Terms of Service for Cracked Studios Limited (RC 9707544): event payments, software services and our products.",
+    },
+    {
+        path: "/privacy",
+        out: "privacy/index.html",
+        title: "Privacy Policy — Cracked Studios",
+        description: "How Cracked Studios Limited collects, uses and protects personal data under the Nigeria Data Protection Act 2023.",
+    },
+    {
+        path: "/refunds",
+        out: "refunds/index.html",
+        title: "Refund Policy — Cracked Studios",
+        description: "How to get unspent event balances, wrong charges and service payments refunded by Cracked Studios Limited.",
+    },
+    {
         path: "/neon-sentinel",
         out: "neon-sentinel/index.html",
         title: "Neon Sentinel — Cracked Studios",

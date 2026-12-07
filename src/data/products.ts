@@ -23,6 +23,19 @@ export interface Product {
 
 export const products: Product[] = [
     {
+        name: "Event Payments",
+        stage: "IN DEVELOPMENT",
+        status: "IN PILOT",
+        track: "financial",
+        chain: null,
+        category: "Financial Software · Event Payments",
+        url: "/event-payments",
+        tagline: "Cashless payments for events in Nigeria: tap cards for attendees, phone payments for vendors.",
+        description:
+            "Attendees pay naira into a wallet by bank transfer and load it onto a reusable NFC card. Vendors take payment on an Android phone, even offline, and every payment is signed by the card. After the event we pay each vendor to their bank account, minus commission, and return leftover card balances to attendees' wallets.",
+        metrics: "In pilot with selected events · Naira · Offline card payments",
+    },
+    {
         name: "Terreno",
         stage: "LIVE",
         status: "LIVE",
